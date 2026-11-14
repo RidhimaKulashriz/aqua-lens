@@ -111,7 +111,7 @@ used. Read in plain English — no remote-sensing jargon.
 On the session detail page click *Download PDF* or *Open report*. The
 PDF mirrors the in-browser report view exactly — same risk card,
 indices, scene metadata, evidence table, advisory disclaimer, and the
-MIT license footer. When the agent layer ran, the PDF also includes
+license footer. When the agent layer ran, the PDF also includes
 a short appendix listing the agents that contributed and any external
 sources the Historian cited.
 

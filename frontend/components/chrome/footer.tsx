@@ -17,7 +17,7 @@ const COLUMNS = [
     links: [
       { href: "/about", label: "About" },
       { href: "/limitations", label: "Limitations" },
-      { href: "https://github.com/RidhimaKulashriz1/aqualens", label: "GitHub" },
+      { href: "https://github.com/aqua-lens/aqualens", label: "GitHub" },
     ],
   },
   {
@@ -42,7 +42,7 @@ export function Footer() {
               risk indicators, not certified water-safety results.
             </p>
             <p className="font-mono text-2xs uppercase tracking-widest text-muted-foreground/70">
-              © {new Date().getFullYear()} RidhimaKulashriz · MIT License
+              © {new Date().getFullYear()} AquaLens
             </p>
           </div>
           <div className="grid grid-cols-2 gap-10 sm:grid-cols-3">

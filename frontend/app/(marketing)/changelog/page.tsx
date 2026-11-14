@@ -97,9 +97,9 @@ const RELEASES: Release[] = [
       {
         title: "Licensing & docs",
         items: [
-          "Code and documentation licensed under MIT.",
+          "Code and documentation status is described in the repository documentation.",
           "NOTICE.md catalogues every third-party Python and Node dependency plus the data sources.",
-          "COMMERCIAL_LICENSE.md clarifies that MIT already permits commercial use.",
+          "Commercial-use terms are not specified by this repository.",
           "Methodology, risk model, API contract, user manual, and frontend design notes shipped under docs/.",
         ],
       },

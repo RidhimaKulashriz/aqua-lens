@@ -3,8 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "description": "AquaLens — autonomous freshwater monitoring agent (frontend)",
-  "license": "UNLICENSED",
-  "author": "RidhimaKulashriz",
   "scripts": {
     "dev": "next dev --turbo",
     "build": "next build",

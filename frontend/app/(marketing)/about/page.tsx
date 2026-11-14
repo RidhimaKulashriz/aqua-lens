@@ -56,7 +56,7 @@ export default function AboutPage() {
           <p className="leading-relaxed">
             AquaLens is designed as a deployment-ready product: deterministic
             where numbers must be reproducible, agentic where context and
-            communication matter. The repository is open-source under the MIT
+            communication matter. The repository is maintained as an open project without a license notice
             License and structured for real-world pilots in municipal,
             environmental, and enterprise workflows.
           </p>
@@ -67,13 +67,13 @@ export default function AboutPage() {
             Author
           </h2>
           <p className="leading-relaxed">
-            RidhimaKulashriz —{" "}
+            AquaLens —{" "}
             <a
               className="text-foreground underline decoration-aqua-500 underline-offset-4 hover:decoration-aqua-600 transition-colors"
-              href="https://github.com/RidhimaKulashriz1"
+              href="https://github.com/aqua-lens"
               rel="noreferrer"
             >
-              github.com/RidhimaKulashriz1
+              github.com/aqua-lens
             </a>
             .
           </p>

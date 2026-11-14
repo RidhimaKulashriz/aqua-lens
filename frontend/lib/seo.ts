@@ -19,8 +19,6 @@ export function buildMetadata(args: {
     title,
     description,
     applicationName: SITE_NAME,
-    authors: [{ name: "RidhimaKulashriz" }],
-    creator: "RidhimaKulashriz",
     keywords: [
       "water quality",
       "remote sensing",
